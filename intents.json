@@ -1,0 +1,168 @@
+
+{
+  "intents": [
+    {
+      "tag": "greeting",
+      "patterns": [
+        "Hello",
+        "Hi",
+        "Hey",
+        "Good morning",
+        "How are you"
+      ],
+      "responses": [
+        "Hello! How can I help you?",
+        "Hi! Welcome to our AI chatbot."
+      ]
+    },
+    {
+      "tag": "ai",
+      "patterns": [
+        "What is AI?",
+        "Explain artificial intelligence",
+        "Tell me about AI",
+        "Define AI",
+        "What is artificial intelligence?"
+      ],
+      "responses": [
+        "AI stands for Artificial Intelligence. It enables machines to perform tasks that normally require human intelligence."
+      ]
+    },
+    {
+      "tag": "machine_learning",
+      "patterns": [
+        "What is Machine Learning?",
+        "Explain ML",
+        "What is ML?",
+        "Tell me about machine learning"
+      ],
+      "responses": [
+        "Machine Learning is a branch of AI that allows computers to learn patterns from data and make predictions without being explicitly programmed for every task."
+      ]
+    },
+    {
+      "tag": "deep_learning",
+      "patterns": [
+        "What is Deep Learning?",
+        "Explain deep learning",
+        "What are neural networks?"
+      ],
+      "responses": [
+        "Deep Learning is a subset of Machine Learning that uses multi-layered neural networks to learn complex patterns."
+      ]
+    },
+    {
+      "tag": "data_science",
+      "patterns": [
+        "What is Data Science?",
+        "Explain data science",
+        "What does a data scientist do?"
+      ],
+      "responses": [
+        "Data Science involves collecting, cleaning, analyzing and interpreting data to discover useful insights."
+      ]
+    },
+    {
+      "tag": "python",
+      "patterns": [
+        "What is Python?",
+        "Explain Python",
+        "Tell me about Python",
+        "Why is Python popular?"
+      ],
+      "responses": [
+        "Python is a popular programming language used in AI, Machine Learning, web development and data science."
+      ]
+    },
+    {
+      "tag": "sql",
+      "patterns": [
+        "What is SQL?",
+        "Explain SQL",
+        "What is a database?"
+      ],
+      "responses": [
+        "SQL stands for Structured Query Language. It is used to store, retrieve and manage data in relational databases."
+      ]
+    },
+    {
+      "tag": "cybersecurity",
+      "patterns": [
+        "What is Cybersecurity?",
+        "Explain cybersecurity",
+        "What is ethical hacking?"
+      ],
+      "responses": [
+        "Cybersecurity is the practice of protecting computers, networks and data from cyber threats and unauthorized access."
+      ]
+    },
+    {
+      "tag": "thanks",
+      "patterns": [
+        "Thank you",
+        "Thanks",
+        "Thank you so much"
+      ],
+      "responses": [
+        "You're welcome!",
+        "Happy to help you!"
+      ]
+    },
+    {
+      "tag": "goodbye",
+      "patterns": [
+        "Bye",
+        "Goodbye",
+        "See you later"
+      ],
+      "responses": [
+        "Goodbye! Have a great day."
+      ]
+    },
+    {
+    "tag": "company_services",
+    "patterns": [
+        "What services do you offer?",
+        "What are your company services?",
+        "Tell me about your services"
+    ],
+    "responses": [
+        "Digit Info Solutions offers Website Design and Development, SEO, Google Ads, Social Media Marketing, Content Marketing and Custom Software Development."
+    ]
+},
+{
+    "tag": "website_development",
+    "patterns": [
+        "Tell me about website development",
+        "Do you develop websites?",
+        "I need a website"
+    ],
+    "responses": [
+        "Digit Info Solutions provides Website Design and Development services to help businesses build their online presence."
+    ]
+},
+{
+    "tag": "digital_marketing",
+    "patterns": [
+        "What is digital marketing?",
+        "Tell me about digital marketing",
+        "Do you provide SEO services?"
+    ],
+    "responses": [
+        "Our digital marketing services include SEO, Google Ads, Social Media Marketing and Content Marketing."
+    ]
+},
+{
+    "tag": "company_contact",
+    "patterns": [
+        "How can I contact your company?",
+        "What is your website?",
+        "Where can I find you?"
+    ],
+    "responses": [
+        "You can visit our official website for company information and contact details: https://digitinfosolutions.com"
+    ]
+}
+  ]
+}
+
